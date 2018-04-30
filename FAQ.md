@@ -16,7 +16,7 @@
 
 #### 5. I don't want to create crowdsale, but I need to create ERC20 token. Could I do it with Token Wizard?
 
-* Yes, you could. In case you are wishing don’t to put tokens on sale but to distribute them to some account, you needed to reserve them to that account in step 2 of Wizard at deployment stage of crowdsale and distribute them after crowdsale finalization following [this guide](https://github.com/poanetwork/token-wizard/wiki/Distribute-reserved-tokens)
+* Yes, you could. In case you are wishing don’t to put tokens on sale but to distribute them to some account, you needed to reserve them to that account in step 2 of Wizard at deployment stage of crowdsale, create short crowdsale and distribute reserved tokens after crowdsale finalization following [this guide](https://github.com/poanetwork/token-wizard/wiki/Distribute-reserved-tokens)
 
 #### 6. I would like to reserve tokens for the team. Is it possible with Token Wizard?
 
