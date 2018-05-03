@@ -45,3 +45,7 @@
 #### 12. How can users contribute to crowdsale created with Token Wizard?
 
 * The simplest way is to use invest page of wizard + MetaMask. But possible contributors of your crowdsale can use any ERC20 compatible wallet, for example MyEtherWallet, MyCrypto, to contribute to crowdsale. All they need to know is the address of crowdsale smart-contract and method signature. For more info read [contibution guide](https://github.com/poanetwork/token-wizard/wiki/Contribution-to-crowdsale).
+
+#### 13. I confirmed transaction in Metamask and after some time of waiting, I see the message in Metamask "Taking too long? Retry with a higher gas price here". Should I increase gas?
+
+No. It can break crowdsale creation. Transactions confirmation in Mainnet can be long. Be patient, wait for confirmation.
