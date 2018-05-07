@@ -49,3 +49,7 @@
 #### 13. I confirmed transaction in Metamask and after some time of waiting, I see the message in Metamask "Taking too long? Retry with a higher gas price here". Should I increase gas?
 
 No. It can break crowdsale creation. Transactions confirmation in Mainnet can be long. Be patient, wait for confirmation.
+
+#### 14. When will reserved tokens be distributed to reserved addresses and unlocked?
+
+Reserved tokens are distributed after you will distribute them with "Distribute reserved tokens" button on management page. Tokens will be unlocked after you will finalize crowdsale.
