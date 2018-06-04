@@ -53,3 +53,7 @@ No. It can break crowdsale creation. Transactions confirmation in Mainnet can be
 #### 14. When will reserved tokens be distributed to reserved addresses and unlocked?
 
 Reserved tokens are distributed after you will distribute them with "Distribute reserved tokens" button on management page. Tokens will be unlocked after you will finalize crowdsale.
+
+#### 15. Where can I check how many reserved tokens are configured for my crowdsale?
+
+The owner of the crowdsale can check reserved tokens destinations and amount of tokens to be reserved in management page of crowdsale. It will look like on [this screenshot](https://user-images.githubusercontent.com/3315606/39579455-37084ed6-4ebd-11e8-93bd-bb7fc23cb87c.png)
