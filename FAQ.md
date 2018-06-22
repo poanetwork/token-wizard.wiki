@@ -57,3 +57,7 @@ Reserved tokens are distributed after you will distribute them with "Distribute 
 #### 15. Where can I check how many reserved tokens are configured for my crowdsale?
 
 The owner of the crowdsale can check reserved tokens destinations and amount of tokens to be reserved in management page of crowdsale. It will look like on [this screenshot](https://user-images.githubusercontent.com/3315606/39579455-37084ed6-4ebd-11e8-93bd-bb7fc23cb87c.png)
+
+#### 16. How can I verify Token Wizard smart-contracts?
+
+If you have created crowdsale with Token Wizard you should get the summary files with smart-contracts source code and other artifacts from Publish page. Use these files and a [verification guide](https://github.com/poanetwork/token-wizard/wiki/Token-Wizard-Verifying-Contracts) to verify these smart-contracts.
