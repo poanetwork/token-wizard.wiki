@@ -21,6 +21,8 @@ Merge policy:
 
 Current approvers:
 - Franco Victorio
+- Fernando Greco
+- Dennis Tikhomirov
 - Viktor Baranov
 - Igor Barinov
 - Roman Storm
