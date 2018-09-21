@@ -1,0 +1,6 @@
+- Google Chrome, Chromium, or Google Chrome Canary
+- [Metamask](https://chrome.google.com/webstore/detail/metamask/nkbihfbeogaeaoehlefnkodbefgpgknn) or [Nifty Wallet](https://chrome.google.com/webstore/detail/nifty-wallet/jbdaocneiiinmjbjlgalhcelgbejmnid) (with native support of POA networks). Ethereum web wallet for Google Chrome. Must have to publish contracts to the network.
+- Testnet coins for testnet GAS and ETH for GAS on mainnet. Create an account in Metamask, copy its address
+    -  Sokol testnet: go to [Sokol faucet](https://faucet-sokol.herokuapp.com/) and get test POA coins.
+    -  Kovan testnet: ask for free coins on [Kovan's gitter](https://gitter.im/kovan-testnet/faucet)
+- Patience. Metamask doesn't support bulk transactions. Simplest crowdsale will ask you to sign ~5 transactions.
