@@ -2,6 +2,18 @@
 **Important!:**
 *All information required for verification of Token Wizard 2.0 crowdsale smart contract is located in a zip file. You must download it on Step 4 of Token Wizard. There is **no** way to get it later.*
 
+- [Typical structure of zip archive with metadata.](#typical-structure-of-zip-archive-with-metadata)
+  * [Minted capped token crowdsale.](#minted-capped-token-crowdsale)
+    + [i_tier.txt](#i_tiertxt)
+    + [Auth-os_addresses.txt](#auth-os_addressestxt)
+    + [MintedCappedCrowdsale_data.txt](#mintedcappedcrowdsale_datatxt)
+    + [MintedCappedProxy.sol](#mintedcappedproxysol)
+  * [Dutch Auction crowdsale.](#dutch-auction-crowdsale)
+    + [Auth-os_addresses.txt](#auth-os_addressestxt-1)
+    + [DutchCrowdsale_data.txt](#dutchcrowdsale_datatxt)
+    + [DutchProxy.sol](#dutchproxysol)
+- [Verification on Etherscan](#verification-on-etherscan)
+
 ## Typical structure of zip archive with metadata.
 
 ### Minted capped token crowdsale.
