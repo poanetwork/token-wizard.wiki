@@ -1,6 +1,6 @@
 If the crowdsale is opened, you can invest in the current tier of crowdsale. However, if the crowdsale is whitelisted, and you are not in the whitelist, you will not be able to buy.
 
-## Invest from MyEtherWallet
+## Contribute from MyEtherWallet
 
 1. Go to [https://www.myetherwallet.com/#contracts](https://www.myetherwallet.com/#contracts)
 
