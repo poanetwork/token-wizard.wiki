@@ -183,7 +183,7 @@ Encoded ABI parameters: 0000000000000000000000009d126f44151f70a4da03f53fcb485dea
 
 The Solidity source code of crowdsale smart-contract (Proxy smart contract of Auth-os "Dutch auction crowdsale" application for Token Wizard)
 
-### Verification on Etherscan
+## Verification on Etherscan
 
 1. Get your crowdsale smart-contract address. There are several ways how you can get it.
  - From zip archive of metadata - it is located in **Auth-os_addresses.txt** in the line `Auth-os MintedCappedIdx address` or `Auth-os Crowdsale proxy address:` (depending on crowdsale strategy)
