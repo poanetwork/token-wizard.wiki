@@ -21,7 +21,7 @@ Welcome to the token-wizard wiki!
     - [Local Version for Development](https://github.com/poanetwork/token-wizard/wiki/Token-Wizard-Local-Dev-Version)
     - [Token Wizard crowdsale Configuration](https://github.com/poanetwork/token-wizard/wiki/Token-Wizard-crowdsale-Configuration)
     - [DApp Tests](https://github.com/poanetwork/token-wizard/wiki/DApp-tests)
-    - [Contract Tests](https://github.com/poanetwork/token-wizard/wiki/Token-Wizard-Contract-Tests)
+    - [Smart Contracts Tests](https://github.com/poanetwork/token-wizard/wiki/Token-Wizard-Smart-Contracts-Tests)
 - [Using POA Networks](https://github.com/poanetwork/token-wizard/wiki/Connecting-to-POA-Networks)
 - [Deployment Time & Gas](https://github.com/poanetwork/token-wizard/wiki/Token-Wizard-Deployment-Time-and-Gas)
 - [Verifying Smart-Contracts](https://github.com/poanetwork/token-wizard/wiki/Token-Wizard-Verifying-Contracts)
