@@ -35,7 +35,7 @@ Welcome to the token-wizard wiki!
 ***
 
 ### For buyers of crowdsales
-- [How to buy a token](https://github.com/poanetwork/token-wizard/wiki/Investment)
+- [How to buy a token](https://github.com/poanetwork/token-wizard/wiki/Contribution-to-crowdsale)
 
 ### Managing the crowdsale
 - [Manage crowdsale page](https://github.com/poanetwork/token-wizard/wiki/Manage-crowdsale-page)
