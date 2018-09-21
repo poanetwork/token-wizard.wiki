@@ -11,16 +11,16 @@ ICOs usually have two or more contracts. One token contract and one or more crow
 
 This tool is free to use and open source. Although the tool is free to use, deploying contracts to the Ethereum network requires GAS in the form of ETHER. See "Deployment Time & Gas" part of Wiki for estimates. It is recommended to test the Token Wizard on Kovan testnet or POA's Sokol testnet, before deploying to the main network. See below for links to obtain testnet tokens for the Kovan or Sokol networks:
 
-__Deploying on POA's Sokol or Main network is much faster then using Ethereum's networks.__
-
  [Kovan Testnet/faucet - Gitter](https://gitter.im/kovan-testnet/faucet)
 
  [Find out other ways to obtain kETH](https://github.com/kovan-testnet/faucet)
 
  [Sokol Testnet/faucet](https://faucet-sokol.herokuapp.com/)
 
- POA Sokol Network RPC URL: https://sokol.poa.network
+ __Deploying on POA's Sokol or Core network is much faster than using Ethereum's networks.__
 
- POA Main Network RPC URL: https://core.poa.network
+ POA Sokol Test Network RPC URL: https://sokol.poa.network
+
+ POA Core Network RPC URL: https://core.poa.network
 
  For a guide on how to connect to the POA network using MetaMask see [here](https://github.com/poanetwork/token-wizard/wiki/Connecting-to-POA-Networks).
