@@ -1,5 +1,5 @@
 
-Token wizard contracts tests are written in javascript with [Truffle framework](http://truffleframework.com/). 
+Token wizard smart contracts tests are written in javascript with [Truffle framework](http://truffleframework.com/). 
 Contracts are deploying in [testrpc](https://github.com/ethereumjs/testrpc) with the script.
 Test scripts are added to Travis CI and executed at every pull request.
 
