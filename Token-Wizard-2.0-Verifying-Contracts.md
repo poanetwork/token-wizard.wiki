@@ -6,7 +6,7 @@
 
 ### Minted capped token crowdsale.
 
-![Screebshot here]()
+![Archive structure](https://github.com/poanetwork/token-wizard/blob/2.0/docs/verification/zip-folder-structure-minted-capped.png)
 
 #### i_tier.txt
 Consists of crowdsale's tier initial paramaters
@@ -105,7 +105,7 @@ The Solidity source code of crowdsale smart-contract (Proxy smart contract of Au
 
 ### Dutch Auction crowdsale.
 
-![Screebshot here]()
+![Archive structure](https://github.com/poanetwork/token-wizard/blob/2.0/docs/verification/zip-folder-structure-dutch-auction.png)
 
 #### Auth-os_addresses.txt
 Consists of addresses of Auth-os [core](https://github.com/auth-os/core) and [applications](https://github.com/auth-os/applications) smart contracts and their metadata
@@ -182,3 +182,33 @@ Encoded ABI parameters: 0000000000000000000000009d126f44151f70a4da03f53fcb485dea
 #### DutchProxy.sol
 
 The Solidity source code of crowdsale smart-contract (Proxy smart contract of Auth-os "Dutch auction crowdsale" application for Token Wizard)
+
+### Verification on Etherscan
+
+1. Get your crowdsale smart-contract address. There are several ways how you can get it.
+ - From zip archive of metadata - it is located in **Auth-os_addresses.txt** in the line `Auth-os MintedCappedIdx address` or `Auth-os Crowdsale proxy address:` (depending on crowdsale strategy)
+ - From contribution or crowdsale page (`Crowdsale Proxy address` field)
+2. Go to Etherscan [https://etherscan.io/](https://etherscan.io/)
+3. Find your smart contract on Etherscan. Insert the address of your smart contract in the search field for that and click "GO"
+
+![Find crowdsale smart-contract](https://github.com/poanetwork/token-wizard/blob/2.0/docs/verification/etherscan-search.png)
+
+4. Switch to code Tab and click **Verify and Publish** button on the opened page
+
+![Verify and publish](https://github.com/poanetwork/token-wizard/blob/2.0/docs/verification/etherscan-verify-and-publish.png)
+
+5. Fill the next fields with the data from your zip archive
+ - **Contract Name** - copy and paste the name of crowdsale smart-contract from the line `Contract name` in the `**********METADATA***********` section of **MintedCappedCrowdsale_data.txt** (for Minted capped crowdsale strategy) and **DutchCrowdsale_data.txt** (for Dutch auction crowdsale strategy)
+ - **Compiler** - choose the stable compiler version depending of what is indicated in the line `Compiler version` in the `**********METADATA***********` section of **MintedCappedCrowdsale_data.txt** (for Minted capped crowdsale strategy) and **DutchCrowdsale_data.txt** (for Dutch auction crowdsale strategy)
+ - **Optimization** - choose **Yes** or **No**, depending of what is indicated in the line `Optimized` in the `**********METADATA***********` section of **MintedCappedCrowdsale_data.txt** (for Minted capped crowdsale strategy) and **DutchCrowdsale_data.txt** (for Dutch auction crowdsale strategy)
+ - **Enter the Solidity Contract Code below** - paste the content of **MintedCappedProxy.sol in case of Minted capped token crowdsale and the content of **DutchProxy.sol** in case of Dutch auction crowdslae
+
+Example of the verification form before submission for Minted Capped crowdsale:
+
+![Minted capped crowdsale verification submission form](https://github.com/poanetwork/token-wizard/blob/2.0/docs/verification/etherscan-submit-minted.png)
+
+Example of the verification form before submission for Dutch auction crowdsale:
+
+![Dutch auction crowdsale verification submission form](https://github.com/poanetwork/token-wizard/blob/2.0/docs/verification/etherscan-submit-dutch-auction.png)
+
+After successful verification of crowdsale smart contract, everyone can go to the address of your smart contract through the link of the kind: https://etherscan.io/address/[CROWDSALE_ADDRESS] and be able to get the source code.
