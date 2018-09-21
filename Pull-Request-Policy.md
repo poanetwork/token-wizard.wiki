@@ -25,11 +25,11 @@ Current approvers:
 - Dennis Tikhomirov
 - Viktor Baranov
 - Igor Barinov
-- Roman Storm
 
 Inactive approvers:
 - Stephan Zharkov 
 - Jeff Christian
+- Roman Storm
 
 _Inactive approvers used to be approvers but not active currently._
 
