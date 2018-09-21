@@ -19,8 +19,8 @@ This tool is free to use and open source. Although the tool is free to use, depl
 
  __Deploying on POA's Sokol or Core network is much faster than using Ethereum's networks.__
 
- POA Sokol Test Network RPC URL: https://sokol.poa.network
+ - POA Sokol Test Network RPC URL: https://sokol.poa.network
 
- POA Core Network RPC URL: https://core.poa.network
+ - POA Core Network RPC URL: https://core.poa.network
 
  For a guide on how to connect to the POA network using MetaMask see [here](https://github.com/poanetwork/token-wizard/wiki/Connecting-to-POA-Networks).
