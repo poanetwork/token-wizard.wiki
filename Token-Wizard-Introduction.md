@@ -23,4 +23,4 @@ This tool is free to use and open source. Although the tool is free to use, depl
 
  - POA Core Network RPC URL: https://core.poa.network
 
- For a guide on how to connect to the POA network using MetaMask see [here](https://github.com/poanetwork/token-wizard/wiki/Connecting-to-POA-Networks).
+ For a guide on how to connect to the POA network using MetaMask or Nifty Wallet see [here](https://github.com/poanetwork/token-wizard/wiki/Connecting-to-POA-Networks).
